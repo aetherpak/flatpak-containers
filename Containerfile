@@ -1,5 +1,5 @@
 # Pin Fedora Minimal as base
-ARG FEDORA_DIGEST=sha256:c29a4fce96a5a00dc4ca9187e11b7252ef43d09ee5d622b1772055e929f0d6da
+ARG FEDORA_DIGEST=sha256:2fc39ad77c8c1e0d2a4eaddca999c3dd041ad6869b7c5b9bd8eaa526743bf3d9
 ARG BASE_IMAGE=flatpak
 
 FROM registry.fedoraproject.org/fedora-minimal@${FEDORA_DIGEST} AS flatpak
